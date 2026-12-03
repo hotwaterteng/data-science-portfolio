@@ -127,6 +127,8 @@ td:last-child, th:last-child { text-align: right; }
 .detail-grid { margin-top: 1.45rem; }
 .project-note { gap: .68rem; padding: clamp(1rem, 2.8vw, 1.55rem); }
 @media (max-width: 660px) { .directory-grid, .detail-grid { grid-template-columns: 1fr; } }
+.skill-list { display: flex; flex-wrap: wrap; gap: .55rem; margin: .65rem 0 0; list-style: none; padding: 0; }
+.skill-list li { padding: .3rem .65rem; border: 1px solid var(--rule); border-radius: 1rem; background: var(--cream); font-size: .88rem; }
 </style>
 </head>
 <body id="top">
@@ -186,9 +188,9 @@ td:last-child, th:last-child { text-align: right; }
     </section>
   </section>
   <section class="section wrap" id="semester-project">
-    <p class="label">Semester project · Class B, Team 03</p>
+    <p class="label">Featured project · CISC7204 Class B, Team 03 · Completed</p>
     <h2>Hong Kong Housing Prices and First Marriage</h2>
-    <p class="section-intro">How were annual housing-price changes associated with first-marriage timing and age composition in Hong Kong from 1997 to 2025?</p>
+    <p class="section-intro"><strong>Research question:</strong> How were annual housing-price changes associated with first-marriage timing and age composition in Hong Kong from 1997 to 2025?</p>
     <div class="evidence">
     <figure class="chart">
       <h3>How did first marriage change?</h3>
@@ -241,6 +243,10 @@ td:last-child, th:last-child { text-align: right; }
       <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage/blob/main/Housing_Marriage_Analysis.ipynb">Jupyter notebook</a>
       <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage/blob/main/reports/Full_Analysis_Report_V2.pdf">Analysis report (PDF)</a>
       <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage/blob/main/data/README.md">Data and sources</a>
+      <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage/blob/main/requirements.txt">Python dependencies</a>
+      <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage/blob/main/outputs_v2/figures/01_long_term_trends.png">Figure 1: Long-term trends</a>
+      <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage/blob/main/outputs_v2/figures/03_age_group_shares.png">Figure 3: Age-group shares</a>
+      <a href="https://github.com/bccyclwy/CISC7204-Team03-Housing-and-First-Marriage#命令行复现">How to reproduce the analysis</a>
     </div>
   </section>
   <section class="section alt-section" id="assignment-01">
@@ -346,7 +352,11 @@ td:last-child, th:last-child { text-align: right; }
       <p class="label">About</p>
       <h2>Ip Soi Teng</h2>
       <p>I am pursuing an MSc in Data Science (Marketing Analytics) at the University of Macau. My background in visual media shapes how I design charts, explain uncertainty, and make analytical decisions easy to follow.</p>
-      <p>I work with Python, SQL, and data visualization. I’m interested in applying those skills to customer insights and marketing performance.</p>
+      <p>I’m interested in applying data analysis to customer insights and marketing performance.</p>
+      <h3 id="technical-skills">Technical skills</h3>
+      <ul class="skill-list" aria-labelledby="technical-skills">
+        <li>Python and pandas</li><li>SQL and BigQuery</li><li>Data cleaning and exploratory analysis</li><li>Time-series analysis</li><li>Matplotlib and data visualization</li><li>Jupyter and GitHub documentation</li>
+      </ul>
     </div>
     </div>
   </section>
