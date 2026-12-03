@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Data science portfolio of Ip Soi Teng, University of Macau. Explore research on Hong Kong housing and first marriage U.S. living space, and Macao payment trends.">
+<meta name="description" content="Data science portfolio of Ip Soi Teng, University of Macau. Explore research on Hong Kong housing and first marriage, U.S. living space, and Macao payment trends.">
 <title>Ip Soi Teng | Data Science Portfolio</title>
 <style>
 :root {
@@ -115,18 +115,16 @@ td:last-child, th:last-child { text-align: right; }
 .payment-figure figcaption { margin-top: .8rem; color: var(--muted); font-size: .9rem; }
 .directory-group { margin-top: 1.75rem; }
 .directory-group > p { margin: .55rem 0 .85rem; color: var(--muted); }
-.directory-grid, .detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .8rem; }
+.directory-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
 .directory-grid { margin: 0; padding: 0; list-style: none; }
-.directory-card, .project-note { display: grid; align-content: start; gap: .45rem; height: 100%; padding: 1.15rem; border: 1px solid var(--rule); border-radius: .8rem; background: var(--cream); }
+.directory-card { display: grid; align-content: start; gap: .45rem; height: 100%; padding: 1.15rem; border: 1px solid var(--rule); border-radius: .8rem; background: var(--cream); }
 .directory-card { text-decoration: none; }
 .directory-card strong { font-size: 1.07rem; }
-.directory-card .label, .project-note .label { margin: 0; }
-.directory-card span:last-child, .note-source { color: var(--muted); font-size: .9rem; }
+.directory-card .label { margin: 0; }
+.directory-card span:last-child { color: var(--muted); font-size: .9rem; }
 .directory-card:hover { border-color: var(--brick); }
 .directory-card:hover strong { color: var(--brick); text-decoration: underline; }
-.detail-grid { margin-top: 1.45rem; }
-.project-note { gap: .68rem; padding: clamp(1rem, 2.8vw, 1.55rem); }
-@media (max-width: 660px) { .directory-grid, .detail-grid { grid-template-columns: 1fr; } }
+@media (max-width: 660px) { .directory-grid { grid-template-columns: 1fr; } }
 .skill-list { display: flex; flex-wrap: wrap; gap: .55rem; margin: .65rem 0 0; list-style: none; padding: 0; }
 .skill-list li { padding: .3rem .65rem; border: 1px solid var(--rule); border-radius: 1rem; background: var(--cream); font-size: .88rem; }
 </style>
@@ -139,7 +137,7 @@ td:last-child, th:last-child { text-align: right; }
     <div class="nav-links">
       <a href="#projects">All projects</a>
       <a href="#semester-project">Featured research</a>
-      <a href="#applied-projects">Programming &amp; marketing</a>
+      <a href="#assignment-01">Bonus assignments</a>
       <a href="#about">About</a>
     </div>
   </nav>
@@ -147,9 +145,9 @@ td:last-child, th:last-child { text-align: right; }
     <div>
       <p class="label">Data Science Portfolio · University of Macau</p>
       <h1>Ip Soi <span>Teng</span></h1>
-      <p class="hero-copy">I’m an MSc Data Science student focused on marketing analytics, with a background in visual media. My projects span time-series research, data quality, programming, and marketing analytics.</p>
+      <p class="hero-copy">I’m an MSc Data Science student focused on marketing analytics, with a background in visual media. This portfolio presents my CISC7204 semester research and two bonus assignments.</p>
       <div class="actions">
-        <a class="button" href="#projects">Browse all projects</a>
+        <a class="button" href="#projects">Browse coursework</a>
         <a class="button secondary" href="https://github.com/hotwaterteng">GitHub profile</a>
       </div>
     </div>
@@ -164,26 +162,14 @@ td:last-child, th:last-child { text-align: right; }
 <main id="main">
   <section class="section wrap" id="projects" aria-labelledby="project-directory-title">
     <p class="label">Portfolio index</p>
-    <h2 id="project-directory-title">All projects</h2>
+    <h2 id="project-directory-title">CISC7204 projects</h2>
     <section class="directory-group" id="coursework" aria-labelledby="coursework-title">
       <h3 id="coursework-title">Data Science &amp; Visualization</h3>
-      <p>The semester research project and all verified CISC7204 portfolio assignments.</p>
+      <p>The featured semester project and Bonus Assignments 01 and 02.</p>
       <ul class="directory-grid">
         <li><a class="directory-card" href="#semester-project"><span class="label">Team 03 · Semester project</span><strong>Hong Kong Housing Prices and First Marriage</strong><span>Time-series analysis, an interactive chart, and the limits of interpreting housing-price movements.</span></a></li>
         <li><a class="directory-card" href="#assignment-01"><span class="label">Assignment 01</span><strong>Peak House, Shrinking Household</strong><span>A U.S. living-space proxy built from housing completions and household size.</span></a></li>
         <li><a class="directory-card" href="#assignment-02"><span class="label">Assignment 02 · Pair 08</span><strong>Mobile Payments and Credit Cards in Macao</strong><span>Thirty quarters of payment and retail data, with an original four-panel visualization.</span></a></li>
-        <li><a class="directory-card" href="#assignment-03"><span class="label">Bonus Assignment 03</span><strong>Data Wrangling with pandas</strong><span>Five notebook topics from Series to file I/O.</span></a></li>
-      </ul>
-    </section>
-    <section class="directory-group" id="applied-projects" aria-labelledby="applied-projects-title">
-      <h3 id="applied-projects-title">Programming &amp; Marketing</h3>
-      <p>Other coursework, an earlier web app, and an in-progress analytics project.</p>
-      <ul class="directory-grid">
-        <li><a class="directory-card" href="#order-event-validation"><span class="label">CISC7201 · Mini Project 01</span><strong>Order Event Data Validation</strong><span>A Python pipeline that processes large CSV files in batches and flags inconsistent order and payment records.</span></a></li>
-        <li><a class="directory-card" href="#player-classification"><span class="label">CISC7201 · Mini Project 02</span><strong>Player Behaviour Classification</strong><span>A baseline classification study exploring how to evaluate rare positive cases.</span></a></li>
-        <li><a class="directory-card" href="#nike-marketing-plan"><span class="label">MKTG7010 · Group 2</span><strong>Nike China Marketing Plan</strong><span>A classroom proposal with distinct tactics for performance runners and style-oriented consumers.</span></a></li>
-        <li><a class="directory-card" href="#ga4-ecommerce"><span class="label">Independent project · In progress</span><strong>GA4 Ecommerce Analytics</strong><span>A BigQuery project exploring event quality before measuring conversion and channel performance.</span></a></li>
-        <li><a class="directory-card" href="#cs50-web-app"><span class="label">CS50 · Earlier project</span><strong>COVID-19 Statistics Web App</strong><span>A Flask app with country-level statistics, a quiz, and saved prevention tips.</span></a></li>
       </ul>
     </section>
   </section>
@@ -296,54 +282,6 @@ td:last-child, th:last-child { text-align: right; }
       <a href="assignment-02/macao-payments.png" aria-label="Open the full-size four-panel Macao payments figure"><img src="assignment-02/macao-payments.png" width="3000" height="2125" loading="lazy" alt="Four quarterly charts comparing payment turnover, payment-to-retail ratios, average transaction amounts, and retail subsectors in Macao. Mobile turnover grew sharply; credit turnover remained broadly steady."></a>
       <figcaption>Pair 08’s revised-proposal figure, 2019 Q1 to 2026 Q2. Payment-to-retail ratios compare the coverage of different series; they are not market shares. <a href="https://github.com/hotwaterteng/data-science-portfolio/blob/main/assignment-02/macao-payments.png">View figure on GitHub</a>.</figcaption>
     </figure>
-  </section>
-  <section class="section wrap" id="more-project-details" aria-labelledby="more-project-heading">
-    <p class="label">Project notes</p>
-    <h2 id="more-project-heading">More project details</h2>
-    <div class="detail-grid">
-      <article class="project-note" id="assignment-03">
-        <p class="label">CISC7204 · Bonus Assignment 03</p>
-        <h3>Data Wrangling with pandas</h3>
-        <p>This notebook series covers common steps in preparing data for analysis: cleaning prices and text, checking what is missing, aggregating by category, and combining tables.</p>
-        <p>Series and Boolean filtering; DataFrame transformations; missing-data checks and imputation; cross-tabs, pivots and group-by summaries; joins and CSV, JSON, and Excel workflows.</p>
-        <p class="note-source">Based on course exercises. This entry summarizes the work without reproducing the exercise sheets or submission notebooks.</p>
-      </article>
-      <article class="project-note" id="order-event-validation">
-        <p class="label">CISC7201 · Mini Project 01</p>
-        <h3>Order Event Data Validation</h3>
-        <p>This Python project checks order and payment event logs for inconsistencies across large CSV inputs.</p>
-        <p>The implementation processes records in batches and standardizes event identifiers, timestamps, currencies, and amounts before applying validation rules.</p>
-        <p class="note-source">Coursework summary.</p>
-      </article>
-      <article class="project-note" id="player-classification">
-        <p class="label">CISC7201 · Mini Project 02</p>
-        <h3>Player Behaviour Classification</h3>
-        <p>This prototype compares a Random Forest built on season-level player features with a version that also uses recent match performance.</p>
-        <p>Evaluation used a separate validation split. Comparing precision and recall showed why high accuracy alone can hide missed cases when positives are rare.</p>
-        <p class="note-source">Prototype; no final platform score is reported.</p>
-      </article>
-      <article class="project-note" id="nike-marketing-plan">
-        <p class="label">MKTG7010 · Group 2</p>
-        <h3>Nike China Marketing Plan</h3>
-        <p>This group coursework proposed a marketing plan for Nike in China, with different approaches for committed runners and consumers drawn to style and local culture.</p>
-        <p>I worked on the tactics and how they fit together, connecting local storytelling, product trial, retail partners and membership.</p>
-        <p class="note-source">Classroom proposal, not work commissioned by Nike.</p>
-      </article>
-      <article class="project-note" id="ga4-ecommerce">
-        <p class="label">Independent project · In progress</p>
-        <h3>GA4 Ecommerce Analytics</h3>
-        <p>I’m using Google’s public GA4 sample in BigQuery to explore acquisition and purchase behaviour.</p>
-        <p>So far I’ve defined key metrics and examined how events without a user identifier can affect conversion and channel comparisons. The dashboard and recommendations are still in progress.</p>
-        <p class="note-source"><a href="https://developers.google.com/analytics/bigquery/web-ecommerce-demo-dataset">Public dataset documentation</a></p>
-      </article>
-      <article class="project-note" id="cs50-web-app">
-        <p class="label">CS50 · Final project</p>
-        <h3>COVID-19 Statistics Web App</h3>
-        <p>An earlier Flask web application for exploring country-level COVID-19 statistics and taking a short quiz.</p>
-        <p>The project also implemented account-based features for saving prevention tips.</p>
-        <p class="note-source"><a href="https://github.com/hotwaterteng/cs50-final-project">Public GitHub repository</a></p>
-      </article>
-    </div>
   </section>
   <section class="section alt-section" id="about">
     <div class="wrap">
