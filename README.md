@@ -2,7 +2,7 @@
 
 [Live portfolio](https://hotwaterteng.github.io/data-science-portfolio/) · [Project directory](https://hotwaterteng.github.io/data-science-portfolio/#projects) · [Featured research](https://hotwaterteng.github.io/data-science-portfolio/#semester-project)
 
-This portfolio presents my data science and marketing projects at the University of Macau, together with selected independent and earlier work.
+This portfolio presents my CISC7204 semester project and two bonus assignments at the University of Macau.
 
 ## Featured CISC7204 research
 
@@ -26,13 +26,12 @@ The analysis uses aggregate statistics from [Hong Kong Rating and Valuation Depa
 | --- | --- |
 | Assignment 01 · Peak House, Shrinking Household | [Analysis repository](https://github.com/hotwaterteng/data-science-project) |
 | Assignment 02 · Mobile Payments and Credit Cards in Macao | [Project files and figure](https://github.com/hotwaterteng/data-science-portfolio/tree/main/assignment-02) |
-| Bonus Assignment 03 · Data Wrangling with pandas | [Coursework summary](https://hotwaterteng.github.io/data-science-portfolio/#assignment-03) |
 
 ## Verification record · 3 December 2026
 
 - Installed Team 03’s listed dependencies in a fresh Python 3.12 environment. Re-ran data preparation, analysis, report generation, and the team validation script on a copy of the public repository. Validation covered 29 annual observations, three source-file hashes, 12 models, and 15 figures.
 - Ran all 24 notebook code cells in sequence using IPython in the same environment, without errors. The four recalculated primary estimates and adjusted p-values agree with the numbers shown in the portfolio at the displayed precision.
-- Portfolio release: [project directory commit](https://github.com/hotwaterteng/data-science-portfolio/commit/7fb3d00d54d05be06d5ccd8256975a81764a23cb) and [featured-project documentation commit](https://github.com/hotwaterteng/data-science-portfolio/commit/614236a552644eacf1fd9a1163c6a6ee362289ce).
+- Portfolio evidence: the [live CISC7204 project directory](https://hotwaterteng.github.io/data-science-portfolio/#projects) and the [featured-project documentation commit](https://github.com/hotwaterteng/data-science-portfolio/commit/614236a552644eacf1fd9a1163c6a6ee362289ce).
 - **Classmate feedback:** Pending. A classmate’s actual comment, the resulting improvement, and its commit should be recorded here after the review. The commits above are implementation evidence, not evidence of a classmate review.
 
 Open `index.html` to preview the portfolio. GitHub Pages serves it from the root of `main` without a build step.
