@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Data science portfolio of Ip Soi Teng, University of Macau. Explore research on Hong Kong housing and first marriage and U.S. living space.">
+<meta name="description" content="Data science portfolio of Ip Soi Teng, University of Macau. Explore research on Hong Kong housing and first marriage U.S. living space, and Macao payment trends.">
 <title>Ip Soi Teng | Data Science Portfolio</title>
 <style>
 :root {
@@ -110,6 +110,9 @@ td:last-child, th:last-child { text-align: right; }
 @media (max-width: 780px) { .hero, .evidence, .case { grid-template-columns: 1fr; } .hero { gap: 2rem; } }
 @media (max-width: 560px) { .wrap { width: calc(100% - 2rem); } .nav { display: block; padding-block: .8rem; } .nav-links { margin-top: .45rem; gap: .35rem .85rem; } .details { grid-template-columns: 1fr; } .bars { padding: 1rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.payment-figure { margin: 2rem 0 0; padding: clamp(.65rem,2vw,1.4rem); background: var(--cream); border: 1px solid var(--rule); border-radius: .9rem; }
+.payment-figure img { display: block; width: 100%; height: auto; border-radius: .35rem; }
+.payment-figure figcaption { margin-top: .8rem; color: var(--muted); font-size: .9rem; }
 </style>
 </head>
 <body id="top">
@@ -229,8 +232,10 @@ td:last-child, th:last-child { text-align: right; }
         <p class="label">Assignment 02 · Macao · Pair 08</p>
         <h2>Mobile Payments and Credit Cards in Macao</h2>
         <p>Did credit-card use decline as mobile payments grew? Our revised proposal compared AMCM payment data with DSEC retail-sales data from 2019 Q1 to 2026 Q2.</p>
-        <p>I collected, cleaned, and analysed the DSEC retail and subsector series and coordinated the project. The aggregate series support a discussion of coexistence. Establishing individual switching would require data on consumers or merchants over time.</p>
+        <p>I collected, cleaned, and analysed the DSEC retail and subsector series and coordinated the project. Mobile-payment turnover rose sharply, while credit-card turnover ended 6.0% above its 2019 Q1 level. The aggregate series show the two payment methods coexisting; they do not show whether individual customers switched.</p>
         <div class="text-links">
+          <a href="https://github.com/hotwaterteng/data-science-portfolio/tree/main/assignment-02">Assignment 02 files and methodology</a>
+          <a href="https://github.com/hotwaterteng/data-science-portfolio/blob/main/assignment-02/data/macao-payments-and-retail.csv">Quarterly dataset (CSV)</a>
           <a href="https://cdn.amcm.gov.mo/uploads/attachment/2026-08/PC_MPS_time_series_22.xls">AMCM payment data</a>
           <a href="https://www.dsec.gov.mo/ts/#!/step2/PredefinedReport/zh-MO/16">DSEC retail-sales data</a>
         </div>
@@ -242,6 +247,10 @@ td:last-child, th:last-child { text-align: right; }
         <p><strong>−54.8%</strong>Change in debit-card turnover</p>
       </div>
     </div>
+    <figure class="payment-figure">
+      <a href="assignment-02/macao-payments.png" aria-label="Open the full-size four-panel Macao payments figure"><img src="assignment-02/macao-payments.png" width="3000" height="2125" loading="lazy" alt="Four quarterly charts comparing payment turnover, payment-to-retail ratios, average transaction amounts, and retail subsectors in Macao. Mobile turnover grew sharply; credit turnover remained broadly steady."></a>
+      <figcaption>Pair 08’s revised-proposal figure, 2019 Q1 to 2026 Q2. Payment-to-retail ratios compare the coverage of different series; they are not market shares. <a href="https://github.com/hotwaterteng/data-science-portfolio/blob/main/assignment-02/macao-payments.png">View figure on GitHub</a>.</figcaption>
+    </figure>
   </section>
   <section class="section alt-section" id="about">
     <div class="wrap">
